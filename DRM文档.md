@@ -60,4 +60,4 @@ mSuperPlayerView.playWithModel(model);
 
 ## 工程Demo下载
 
-[Android工程Demo链接](
+[Android工程Demo链接](https://github.com/tencentyun/SuperPlayer_Android.git)
