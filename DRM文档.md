@@ -56,7 +56,15 @@ mSuperPlayerView.playWithModel(model);
 
 关于防盗链内容，您可以参考此篇文档：[使用播放器播放视频](https://cloud.tencent.com/document/product/266/34101)
 
-
+如果您需要进行防盗链加密，还需要以下参数：
+```java
+...
+model.videoId.timeout = ...;// 【可选】加密链接超时时间戳，转换为16进制小写字符串，腾讯云 CDN 服务器会根据该时间判断该链接是否有效。
+model.videoId.us = ...;  // 【可选】唯一标识请求，增加链接唯一性
+model.videoId.sign = ...;// 【可选】防盗链签名
+model.videoId.rlimit = ...;// 【V3可选】允许不同 IP 的播放次数，仅当开启防盗链且需要开启试看时填写
+...
+```
 
 ## 工程Demo下载
 
